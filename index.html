@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jumia Clone - Shop Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">Shop<span>Mart</span></h1>
+    <input type="text" id="searchInput" placeholder="Search products, brands...">
+    <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <div class="filters">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="smartphones">Phones</button>
+    <button class="filter-btn" data-category="laptops">Laptops</button>
+    <button class="filter-btn" data-category="fragrances">Perfume</button>
+    <button class="filter-btn" data-category="groceries">Groceries</button>
+    <button class="filter-btn" data-category="home-decoration">Home</button>
+  </div>
+
+  <main>
+    <div id="productList" class="product-grid"></div>
+    <p id="loading">Loading products...</p>
+  </main>
+
+  <!-- Cart Sidebar -->
+  <div id="cartDrawer" class="cart-drawer hidden">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart">X</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <h3>Total: ₦<span id="cartTotal">0</span></h3>
+      <button id="clearCart">Clear Cart</button>
+      <button id="checkoutBtn">Checkout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
