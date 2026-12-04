@@ -1,13 +1,25 @@
-# E-Commerce Product Page
+# 🛒 Ecommerce App - Online Shopping Website
 
-A Jumia-style product listing with search, filter by category, and a working shopping cart with total calculation.
+A modern online store website where customers can browse products, view details, and add items to cart.
 
-Built with: HTML, CSS, JavaScript
+![Preview](screenshot.png)
 
-Features:
-- Search products
-- Filter by category
-- Add to cart
-- Cart total calculation
+## ✨ Features
+- Product listing with images & prices
+- Product details view
+- Add to Cart functionality
+- Search / Filter products
+- Fully responsive - works on phone & desktop
 
-Live Demo: Paste your link here after you deploy it
+## 🛠️ Built With
+- HTML
+- CSS
+- JavaScript
+
+## 🔗 Live Demo
+👉 https://okigbochukwu49-stack.github.io/ecommerce-app/
+
+## 👨‍💻 Developer
+**Okigbo Jude Chukwuemeka**
+Frontend Developer | Warri, Nigeria
+📧 okigbochukwu49@gmail.com
