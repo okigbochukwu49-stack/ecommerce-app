@@ -1,5 +1,8 @@
 # 🛒 Ecommerce App - Online Shopping Website
 
+## 🔗 Live Demo
+👉 https://okigbochukwu49-stack.github.io/ecommerce-app/
+
 A modern online store website where customers can browse products, view details, and add items to cart.
 
 ![Preview](screenshot.png)
@@ -15,9 +18,6 @@ A modern online store website where customers can browse products, view details,
 - HTML
 - CSS
 - JavaScript
-
-## 🔗 Live Demo
-👉 https://okigbochukwu49-stack.github.io/ecommerce-app/
 
 ## 👨‍💻 Developer
 **Okigbo Jude Chukwuemeka**
